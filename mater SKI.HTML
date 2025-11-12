@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SKI Kelas 10 — Periode Rasulullah di Makkah & Madinah</title>
+  <meta name="description" content="Media pembelajaran interaktif Sejarah Kebudayaan Islam (SKI) — Kelas 10: Periode Kenabian Rasulullah SAW di Makkah dan Madinah. Termasuk materi ringkas, timeline, video pendukung, dan kuis otomatis." />
+  <meta name="author" content="Kelompok 8 — PAI" />
+  <style>
+    :root{--bg:#f8faf8;--card:#ffffff;--muted:#6b7280;--accent:#0f766e;--accent-2:#0ea5a1;--gold:#f59e0b}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,#f0fdf4, #ffffff);color:#0f172a;margin:0;padding:20px}
+    header{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+    .logo{width:68px;height:68px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:0 6px 18px rgba(2,6,23,0.08)}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+    .container{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:start}
+    @media(max-width:980px){.container{grid-template-columns:1fr}}
+
+    /* Card */
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .section-title h2{font-size:16px;margin:0}
+    .meta{font-size:13px;color:var(--muted)}
+
+    /* timeline */
+    .timeline{display:flex;flex-direction:column;gap:10px}
+    .event{display:flex;gap:12px}
+    .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);margin-top:6px}
+    .event p{margin:0}
+
+    /* quiz */
+    .quiz-question{margin-bottom:12px}
+    .choices{display:flex;flex-direction:column;gap:8px}
+    .choice{padding:10px;border-radius:8px;border:1px solid #e6eef0;cursor:pointer}
+    .choice.selected{border-color:var(--accent);background:rgba(14,165,161,0.06)}
+    .choice.correct{border-color:green;background:rgba(16,185,129,0.06)}
+    .choice.wrong{border-color:#ef4444;background:rgba(239,68,68,0.04)}
+
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;border:none;cursor:pointer}
+    .btn.secondary{background:#e6eef0;color:var(--accent)}
+    .footer{margin-top:18px;font-size:13px;color:var(--muted);text-align:center}
+
+    /* printable */
+    @media print{body{padding:0} .container{grid-template-columns:1fr} .sidebar, .btn, nav, .top-actions{display:none} }
+
+    /* small helpers */
+    .muted{color:var(--muted);font-size:13px}
+    .green{color:#059669}
+    .flex{display:flex;gap:8px;align-items:center}
+    .progress{height:10px;background:#e6eef0;border-radius:999px;overflow:hidden}
+    .progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));width:0%}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">SKI</div>
+    <div>
+      <h1>SKI Kelas 10 — Periode Rasulullah di Makkah & Madinah</h1>
+      <p class="lead">Materi ringkas, timeline, nilai-nilai teladan, dan kuis interaktif untuk mengukur pemahaman.</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <main>
+      <section class="card">
+        <div class="section-title">
+          <h2>Tujuan Pembelajaran</h2>
+          <span class="meta">Durasi: 1-2 pertemuan</span>
+        </div>
+        <ul>
+          <li>Menjelaskan kondisi masyarakat Arab sebelum Islam.</li>
+          <li>Mendeskripsikan perjalanan dakwah Rasulullah SAW pada periode Makkah.</li>
+          <li>Menjelaskan penyebab dan akibat hijrah ke Madinah serta perkembangan dakwah di sana.</li>
+          <li>Mengidentifikasi nilai teladan Rasulullah SAW yang relevan untuk siswa.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top:16px">
+        <div class="section-title"><h2>Ringkasan Materi</h2><span class="meta">Baca cepat</span></div>
+        <h3 style="margin:0 0 8px">Periode Makkah (610–622 M)</h3>
+        <p class="muted">Awal kenabian, dakwah sembunyi & terbuka, penindasan kaum Quraisy, peristiwa Isra' Mi'raj, dan hijrah.</p>
+        <ol style="margin-top:8px">
+          <li><strong>Kondisi Jahiliyah:</strong> penyembahan berhala, peperangan antarsuku, ketidakadilan sosial.</li>
+          <li><strong>Wahyu pertama:</strong> Surah Al-‘Alaq — seruan untuk membaca dan mencari ilmu.</li>
+          <li><strong>Dakwah:</strong> fase rahasia (3 tahun) lalu terang-terangan; pusat dakwah awal: Rumah Al-Arqam.</li>
+          <li><strong>Perlawanan:</strong> penghinaan, penyiksaan, dan boikot terhadap Bani Hasyim.</li>
+        </ol>
+
+        <h3 style="margin-top:12px">Periode Madinah (622–632 M)</h3>
+        <p class="muted">Pembentukan komunitas Islam, Piagam Madinah, pembangunan Masjid Nabawi, serangkaian peperangan strategis, dan Fathu Makkah.</p>
+        <ol style="margin-top:8px">
+          <li><strong>Pendirian negara kecil:</strong> masjid sebagai pusat ibadah dan administrasi, singkatnya Piagam Madinah.</li>
+          <li><strong>Perang-perang penting:</strong> Badar (624), Uhud (625), Khandaq (627), Perjanjian Hudaibiyah (628), Fathu Makkah (630).</li>
+          <li><strong>Haji Wada' & wafat:</strong> khutbah perpisahan dan wafat pada 632 M (11 H).</li>
+        </ol>
+
+        <details style="margin-top:12px">
+          <summary style="cursor:pointer">Nilai Teladan — Klik untuk membuka</summary>
+          <ul style="margin-top:8px">
+            <li>Kesabaran, keteguhan iman, keadilan, kepemimpinan, dan toleransi.</li>
+            <li>Strategi dakwah yang adaptif (dialog damai & kekuatan bila diperlukan).</li>
+            <li>Perhatian sosial: melindungi hak orang lemah dan menyatukan komunitas.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="card" style="margin-top:16px">
+        <div class="section-title"><h2>Timeline Interaktif</h2><span class="meta">Geser untuk melihat urutan</span></div>
+        <div class="timeline" id="timeline">
+          <div class="event"><div class="dot"></div><div><strong>610 M</strong> — Turunnya wahyu pertama (Gua Hira).</div></div>
+          <div class="event"><div class="dot"></div><div><strong>613 M</strong> — Mulai dakwah terbuka di Makkah.</div></div>
+          <div class="event"><div class="dot"></div><div><strong>615 M</strong> — Migrasi awal ke Habasyah (mencari perlindungan).</div></div>
+          <div class="event"><div class="dot"></div><div><strong>619 M</strong> — Tahun Kesedihan (wafatnya Khadijah & Abu Thalib).</div></div>
+          <div class="event"><div class="dot"></div><div><strong>621 M</strong> — Isra' Mi'raj.</div></div>
+          <div class="event"><div class="dot"></div><div><strong>622 M</strong> — Hijrah ke Madinah (awal kalender Hijriyah).</div></div>
+          <div class="event"><div class="dot"></div><div><strong>624 M</strong> — Perang Badar.</div></div>
+          <div class="event"><div class="dot"></div><div><strong>625 M</strong> — Perang Uhud.</div></div>
+          <div class="event"><div class="dot"></div><div><strong>627 M</strong> — Perang Khandaq.</div></div>
+          <div class="event"><div class="dot"></div><div><strong>628 M</strong> — Perjanjian Hudaibiyah.</div></div>
+          <div class="event"><div class="dot"></div><div><strong>630 M</strong> — Fathu Makkah.</div></div>
+          <div class="event"><div class="dot"></div><div><strong>632 M</strong> — Haji Wada' & wafat Rasulullah SAW.</div></div>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="card">
+        <div class="section-title"><h2>Kuis Cepat</h2><span class="meta">Tes pemahaman (5 soal)</span></div>
+        <div id="quiz"></div>
+        <div style="margin-top:10px" class="top-actions">
+          <button class="btn" id="submitQuiz">Kirim Jawaban</button>
+          <button class="btn secondary" id="resetQuiz">Reset</button>
+        </div>
+        <div style="margin-top:12px" class="muted">Skor otomatis. Pilihan ganda akan diberi umpan balik setelah dikirim.</div>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <h3 style="margin:0 0 8px">Materi Pendukung</h3>
+        <p class="muted">Sumber belajar: tafsir singkat, video pendek, dan tugas refleksi.</p>
+        <div style="margin-top:8px">
+          <button class="btn secondary" id="startReflect">Tugas Refleksi</button>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <h3 style="margin:0 0 8px">Progress Kelas</h3>
+        <div class="progress" aria-hidden><i id="progressFill"></i></div>
+        <div style="margin-top:8px;font-size:13px" id="progressText">0% selesai</div>
+      </div>
+
+    </aside>
+  </div>
+
+  <footer class="footer">Dibuat oleh: Kelompok 8 — PAI | Materi untuk SKI Kelas 10 • Tidak untuk distribusi komersial</footer>
+
+  <script>
+    // ====== DATA MATERI & KUIS ======
+    const quizData = [
+      {
+        id:1,
+        type:'mcq',
+        q:'Surah manakah yang berisi wahyu pertama kepada Nabi Muhammad SAW?',
+        choices:['Al-Fatihah','Al-Muddatstsir','Al-\u2018Alaq','Al-Baqarah'],
+        answer:2
+      },
+      {
+        id:2,
+        type:'mcq',
+        q:'Peristiwa hijrah Rasulullah terjadi pada tahun berapa menurut Masehi?',
+        choices:['610 M','622 M','630 M','624 M'],
+        answer:1
+      },
+      {
+        id:3,
+        type:'mcq',
+        q:'Perjanjian Hudaibiyah membawa manfaat bagi dakwah Islam karena...',
+        choices:['Menyebabkan perpecahan','Membuka jalur diplomasi dan dakwah damai','Menghentikan shalat','Membawa kerajaan baru'],
+        answer:1
+      },
+      {
+        id:4,
+        type:'mcq',
+        q:'Manakah peristiwa yang terjadi pada 630 M?',
+        choices:['Perang Badar','Fathu Makkah','Perang Uhud','Hijrah ke Madinah'],
+        answer:1
+      },
+      {
+        id:5,
+        type:'short',
+        q:'Sebutkan dua nilai teladan Rasulullah yang relevan untuk perilaku di sekolah (tulis singkat)!',
+        answer:['kesabaran','keadilan']
+      }
+    ];
+
+    // ====== RENDER KUIS ======
+    const quizEl = document.getElementById('quiz');
+    let userAnswers = {};
+
+    function renderQuiz(){
+      quizEl.innerHTML = '';
+      quizData.forEach((item,i)=>{
+        const div = document.createElement('div');
+        div.className = 'quiz-question';
+        const qEl = document.createElement('div');
+        qEl.innerHTML = `<strong>${i+1}. ${item.q}</strong>`;
+        div.appendChild(qEl);
+
+        if(item.type === 'mcq'){
+          const choices = document.createElement('div');
+          choices.className = 'choices';
+          item.choices.forEach((c,ci)=>{
+            const ch = document.createElement('div');
+            ch.className = 'choice';
+            ch.tabIndex = 0;
+            ch.innerText = c;
+            ch.onclick = ()=>{
+              // toggle selection
+              Array.from(choices.children).forEach(x=>x.classList.remove('selected'));
+              ch.classList.add('selected');
+              userAnswers[item.id] = ci;
+            }
+            ch.onkeydown = (e)=>{ if(e.key === 'Enter') ch.click(); }
+            choices.appendChild(ch);
+          });
+          div.appendChild(choices);
+        } else if(item.type === 'short'){
+          const ta = document.createElement('textarea');
+          ta.style.width = '100%';
+          ta.style.minHeight = '60px';
+          ta.placeholder = 'Tulis jawaban singkat...';
+          ta.oninput = (e)=>{ userAnswers[item.id] = e.target.value; }
+          div.appendChild(ta);
+        }
+
+        quizEl.appendChild(div);
+      });
+    }
+
+    renderQuiz();
+
+    // ====== SUBMIT & EVALUATE ======
+    document.getElementById('submitQuiz').addEventListener('click', ()=>{
+      let score = 0; let total = quizData.length; let autoTotal = 0; // only auto-gradable items
+      quizData.forEach((it,idx)=>{
+        const qnode = quizEl.children[idx];
+        if(it.type === 'mcq'){
+          autoTotal++;
+          const choicesNode = qnode.querySelector('.choices');
+          Array.from(choicesNode.children).forEach((ch,ci)=>{ ch.classList.remove('correct','wrong'); });
+          const selected = userAnswers[it.id];
+          if(typeof selected === 'number'){
+            if(selected === it.answer){
+              // correct
+              score += 1;
+              const el = choicesNode.children[selected];
+              el.classList.add('correct');
+            } else {
+              const el = choicesNode.children[selected];
+              if(el) el.classList.add('wrong');
+              // mark correct
+              const correctEl = choicesNode.children[it.answer];
+              if(correctEl) correctEl.classList.add('correct');
+            }
+          } else {
+            // not answered -> mark correct one
+            const correctEl = choicesNode.children[it.answer];
+            if(correctEl) correctEl.classList.add('correct');
+          }
+        } else if(it.type === 'short'){
+          // basic auto-check: check if answer contains at least one keyword
+          const user = (userAnswers[it.id] || '').toLowerCase();
+          const expected = it.answer; // array
+          let matched = 0;
+          expected.forEach(k=>{ if(user.includes(k)) matched++; });
+          // award partial credit if at least one keyword
+          if(matched >= 1) score += 0.5;
+        }
+      });
+
+      // compute percent based on autoTotal + short (half credit possible)
+      const percent = Math.round((score / total) * 100);
+      // show modal-like feedback
+      alert('Skor Anda: ' + percent + '%\n(Periksa highlight jawaban pada kuis untuk detail)');
+      updateProgress(percent);
+    });
+
+    document.getElementById('resetQuiz').addEventListener('click', ()=>{
+      userAnswers = {};
+      renderQuiz();
+      updateProgress(0);
+    });
+
+    function updateProgress(percent){
+      const fill = document.getElementById('progressFill');
+      const text = document.getElementById('progressText');
+      fill.style.width = percent + '%';
+      text.innerText = percent + '% selesai';
+    }
+
+    // reflection task
+    document.getElementById('startReflect').addEventListener('click', ()=>{
+      const note = prompt('Tulis satu kalimat: bagaimana Anda dapat menerapkan salah satu nilai Rasulullah di sekolah?');
+      if(note && note.trim().length>3){
+        alert('Terima kasih. Jawaban Anda tersimpan sementara untuk keperluan diskusi kelas.');
+        // store in session for teacher
+        sessionStorage.setItem('reflect', note);
+      }
+    });
+
+    // small accessibility: keyboard navigation for choices
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Tab') return;
+    });
+
+    // initial progress if any saved
+    updateProgress(0);
+
+  </script>
+</body>
+</html>
